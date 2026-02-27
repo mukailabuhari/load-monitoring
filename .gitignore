@@ -1,0 +1,18 @@
+
+---
+
+## 🛑 New `.gitignore`
+
+```gitignore
+# Ignore build artifacts
+*.exe
+*.o
+*.out
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore system files
+.DS_Store
+Thumbs.db
